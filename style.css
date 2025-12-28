@@ -1,0 +1,11 @@
+
+body{
+margin:0;font-family:Poppins,Arial;background:#0b0b0b;color:#fff;
+}
+header{text-align:center;padding:50px;}
+header img{width:180px;}
+.social a{margin:10px;color:#d4af37;text-decoration:none;font-size:18px;}
+section{padding:50px;text-align:center;}
+.gallery img{width:260px;border-radius:15px;margin:15px;border:2px solid #d4af37;}
+.btn{background:#d4af37;color:#000;padding:10px 25px;border-radius:30px;text-decoration:none;}
+input,textarea,button{padding:10px;margin:10px;width:80%;}
